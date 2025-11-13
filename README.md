@@ -4,6 +4,7 @@
 ~~~shell
 cd <Repository Root>/csrc/binop
 make
+export PYTHONPATH=<Repository Root>/csrc/binop:$PYTHONPATH
 ~~~
 # MNIST
 
